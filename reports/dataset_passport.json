@@ -1,0 +1,13 @@
+{
+  "title": "Traffic Crashes - Crashes",
+  "sourceType": "Портал открытых данных",
+  "format": "CSV",
+  "url": "https://data.cityofchicago.org/Transportation/Traffic-Crashes-Crashes/85ca-t3if",
+  "owner": "Chicago Police Department",
+  "updated": "2026-11-30",
+  "license": "условия указаны на странице",
+  "unit": "Одна строка = одно зарегистрированное ДТП",
+  "fields": "CRASH_RECORD_ID, CRASH_DATE, WEATHER_CONDITION, LIGHTING_CONDITION, ROADWAY_SURFACE_COND, ROAD_DEFECT, POSTED_SPEED_LIMIT, TRAFFIC_CONTROL_DEVICE, DEVICE_CONDITION, TRAFFICWAY_TYPE, ALIGNMENT, INTERSECTION_RELATED_I, FIRST_CRASH_TYPE, NUM_UNITS, MOST_SEVERE_INJURY, INJURIES_FATAL, INJURIES_INCAPACITATING, INJURIES_UNKNOWN, INJURIES_TOTAL",
+  "task": "Анализ взаимосвязи дорожных условий, характеристик транспортной инфраструктуры и тяжести последствий дорожно-транспортных происшествий в Чикаго за 2025 год. Выявление сочетаний факторов, связанных с повышенной долей ДТП с тяжёлыми или смертельными травмами, посредством многомерного анализа и сравнения групп наблюдений.",
+  "risks": "Данные охватывают только зарегистрированные ДТП, относящиеся к юрисдикции Chicago Police Department. Часть характеристик фиксируется на основании оценок сотрудников полиции и сообщений участников ДТП, что может приводить к неточностям. Установленное ограничение скорости не отражает фактическую скорость транспортных средств. Записи могут корректироваться после публикации. Отсутствие сведений об общем транспортном потоке не позволяет оценить вероятность возникновения ДТП. Выявленные статистические связи не доказывают причинно-следственную зависимость. Отдельная лицензия не указана, действуют условия использования портала."
+}
