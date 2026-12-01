@@ -50,6 +50,7 @@ local_settings.py
 secrets.json
 *.key
 *.pem
+*.docx
 
 # Логи и тесты
 *.log
