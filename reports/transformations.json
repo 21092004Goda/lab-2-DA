@@ -1,0 +1,56 @@
+{
+  "source": "data/raw/student-por.csv",
+  "source_sha256": "a7594a11d7771c0efe1a740824e0e833da9c4cad07c39a9766a874575563fb3f",
+  "rows": 649,
+  "working_columns": [
+    "absences",
+    "studytime",
+    "G3"
+  ],
+  "output_columns": [
+    "absences",
+    "studytime",
+    "G3"
+  ],
+  "outcome": "G3",
+  "hypothesis_inputs": {
+    "H1": [
+      "absences"
+    ],
+    "H2": [
+      "studytime"
+    ]
+  },
+  "category_encoding": {
+    "studytime": "retain existing ordinal codes 1–4; not exact hours"
+  },
+  "studytime": {
+    "1": "<2 h/week",
+    "2": "2–5 h/week",
+    "3": "5–10 h/week",
+    "4": ">10 h/week"
+  },
+  "log_transform": null,
+  "scaling": null,
+  "imputation": null,
+  "row_order": "original; no filtering or sorting; zero-based position matches all files",
+  "csv": {
+    "separator": ",",
+    "encoding": "utf-8-sig",
+    "index": false
+  },
+  "steps": [
+    "read semicolon CSV",
+    "audit full table",
+    "retain all rows and values",
+    "select absences, studytime, G3",
+    "validate and retain studytime ordinal codes",
+    "designate G3 as outcome",
+    "export and verify"
+  ],
+  "versions": {
+    "python": "3.12.10",
+    "pandas": "3.1.2",
+    "numpy": "2.5.5"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "complete_runs": 2,
+  "identical_outputs": true,
+  "runs": [
+    {
+      "working_directory": "StudentPerformance_LR2",
+      "code_cells": 12,
+      "hashes": {
+        "data/processed/cleaned.csv": "4d08cdc539ffb04e2ca2fe45e31987b856396f7fb46f92e5f6e1580a3febf224",
+        "data/processed/features.csv": "8359949eaa3ef46730115026b0806c6d1dd37404eff11cc78e778964e52401bb",
+        "reports/results.json": "66ae705e8775d043355993427f1ecd7c02a568271d1ddda9f2b9383eb29f335d",
+        "reports/transformations.json": "a76ba17baf620f120873b45f7f3d123096b2f19e4e7c6c8397702c5a8e81d406"
+      }
+    },
+    {
+      "working_directory": "notebooks",
+      "code_cells": 12,
+      "hashes": {
+        "data/processed/cleaned.csv": "4d08cdc539ffb04e2ca2fe45e31987b856396f7fb46f92e5f6e1580a3febf224",
+        "data/processed/features.csv": "8359949eaa3ef46730115026b0806c6d1dd37404eff11cc78e778964e52401bb",
+        "reports/results.json": "66ae705e8775d043355993427f1ecd7c02a568271d1ddda9f2b9383eb29f335d",
+        "reports/transformations.json": "a76ba17baf620f120873b45f7f3d123096b2f19e4e7c6c8397702c5a8e81d406"
+      }
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "csv_rows": 649,
+  "raw_and_cleaned_columns": 33,
+  "features_columns": 3,
+  "raw_matches_download": true,
+  "row_alignment_verified": true,
+  "executed_code_cells": 12,
+  "complete_runs": 2,
+  "identical_outputs": true,
+  "passport_fields": 11,
+  "role_rows": 33,
+  "before_after_metrics": 7,
+  "rubric_items": 11,
+  "pdf_pages_visually_checked": 8,
+  "old_project_files_unchanged": 33
+}

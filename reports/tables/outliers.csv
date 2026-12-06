@@ -1,0 +1,6 @@
+﻿column,q1,q3,lower,upper,count,values
+age,16.0,18.0,13.0,21.0,1,[np.int64(22)]
+absences,0.0,6.0,-9.0,15.0,21,"[np.int64(16), np.int64(18), np.int64(21), np.int64(22), np.int64(24), np.int64(26), np.int64(30), np.int64(32)]"
+G1,10.0,13.0,5.5,17.5,16,"[np.int64(0), np.int64(4), np.int64(5), np.int64(18), np.int64(19)]"
+G2,10.0,13.0,5.5,17.5,25,"[np.int64(0), np.int64(5), np.int64(18), np.int64(19)]"
+G3,10.0,14.0,4.0,20.0,16,"[np.int64(0), np.int64(1)]"

@@ -1,0 +1,18 @@
+{
+  "download_date": "2026-12-06",
+  "url": "https://archive.ics.uci.edu/static/public/320/student%2Bperformance.zip",
+  "downloaded_file": "data/raw/student_performance.zip",
+  "extraction": "student_performance.zip -> student.zip -> student-por.csv and student.txt",
+  "selected_table": "student-por.csv",
+  "row_selection": "all 649 rows, original order; no join with mathematics",
+  "working_columns": [
+    "absences",
+    "studytime",
+    "G3"
+  ],
+  "raw_sha256": "a7594a11d7771c0efe1a740824e0e833da9c4cad07c39a9766a874575563fb3f",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "citation": "Cortez, P. (2008). Student Performance [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5TG7T",
+  "passport": "11 fields entered into LMS constructor 46062 and exported using Copy as JSON on 2026-12-06"
+}

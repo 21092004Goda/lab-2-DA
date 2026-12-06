@@ -1,0 +1,18 @@
+﻿column,values,space_cells,case_variants
+school,GP | MS,0,0
+sex,F | M,0,0
+address,R | U,0,0
+famsize,GT3 | LE3,0,0
+Pstatus,A | T,0,0
+Mjob,at_home | health | other | services | teacher,0,0
+Fjob,at_home | health | other | services | teacher,0,0
+reason,course | home | other | reputation,0,0
+guardian,father | mother | other,0,0
+schoolsup,no | yes,0,0
+famsup,no | yes,0,0
+paid,no | yes,0,0
+activities,no | yes,0,0
+nursery,no | yes,0,0
+higher,no | yes,0,0
+internet,no | yes,0,0
+romantic,no | yes,0,0

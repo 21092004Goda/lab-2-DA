@@ -1,0 +1,46 @@
+[
+  {
+    "name": "uci.zip",
+    "url": "https://archive.ics.uci.edu/static/public/320/student%2Bperformance.zip",
+    "method": "GET",
+    "status": 200,
+    "content_type": null,
+    "content_length": null,
+    "last_modified": null,
+    "checked_on": "2026-12-06",
+    "bytes": 40735,
+    "sha256": "82ae9d66437b9808df42e8c89d2bb179c46e9cfbcf06f38abc1d20b3b747e177",
+    "members": [
+      ".student.zip_old",
+      "student.zip"
+    ]
+  },
+  {
+    "name": "xapi.zip",
+    "url": "https://www.kaggle.com/api/v1/datasets/download/aljarah/xAPI-Edu-Data",
+    "method": "GET",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "name": "pisa_codebook.xlsx",
+    "url": "https://webfs.oecd.org/pisa2022/CY08MSP_CODEBOOK_27thJune24.xlsx",
+    "method": "GET",
+    "status": 200,
+    "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    "content_length": "3880763",
+    "last_modified": "Wed, 08 Oct 2025 13:02:18 GMT",
+    "checked_on": "2026-12-06",
+    "bytes": 3880763,
+    "sha256": "e130e8ea3bb328d09a02789291673531300870967e236dd8f658e7052e12c974"
+  },
+  {
+    "name": "pisa_student.zip",
+    "url": "https://webfs.oecd.org/pisa2022/STU_QQQ_SPSS.zip",
+    "method": "HEAD",
+    "status": 200,
+    "content_type": "application/x-zip-compressed",
+    "content_length": "682364259",
+    "last_modified": "Tue, 28 May 2024 07:58:35 GMT",
+    "checked_on": "2026-12-06"
+  }
+]

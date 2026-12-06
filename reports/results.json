@@ -1,0 +1,35 @@
+{
+  "raw_shape": [
+    649,
+    33
+  ],
+  "cleaned_shape": [
+    649,
+    33
+  ],
+  "features_shape": [
+    649,
+    3
+  ],
+  "missing_cells": 0,
+  "full_duplicates": 0,
+  "category_space_cells": 0,
+  "category_case_variants": 0,
+  "outlier_cells": 79,
+  "outlier_rows": 60,
+  "absences_outliers": 21,
+  "zero_grades": 15,
+  "repeated_profiles": 403,
+  "changed_cells": 0,
+  "removed_rows": 0,
+  "absences_statistics": {
+    "count": 649.0,
+    "mean": 3.6594761171032357,
+    "median": 2.0,
+    "min": 0.0,
+    "max": 32.0,
+    "skew": 2.020693704014018
+  },
+  "cleaned_sha256": "4d08cdc539ffb04e2ca2fe45e31987b856396f7fb46f92e5f6e1580a3febf224",
+  "features_sha256": "8359949eaa3ef46730115026b0806c6d1dd37404eff11cc78e778964e52401bb"
+}

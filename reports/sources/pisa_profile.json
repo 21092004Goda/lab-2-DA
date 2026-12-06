@@ -1,0 +1,66 @@
+{
+  "columns_in_codebook": 1278,
+  "max_varnum": 1278,
+  "rows_from_country_counts": 613744,
+  "example_country_counts": [
+    {
+      "A": "CNT",
+      "B": "Country code 3-character",
+      "C": "CHAR",
+      "D": "3.0",
+      "E": "1"
+    },
+    {
+      "G": "ALB",
+      "H": "Albania",
+      "I": "6129",
+      "J": "0.99860000000000004"
+    },
+    {
+      "G": "ARE",
+      "H": "United Arab Emirates",
+      "I": "24600",
+      "J": "4.0082000000000004"
+    },
+    {
+      "G": "ARG",
+      "H": "Argentina",
+      "I": "12111",
+      "J": "1.9733000000000001"
+    }
+  ],
+  "fields": [
+    {
+      "A": "ST062Q01TA",
+      "B": "In the last two full weeks of school, how often: I [skipped] a whole school day",
+      "C": "NUM",
+      "D": "2.0",
+      "E": "99",
+      "F": "1.0-4.0"
+    },
+    {
+      "A": "ST296Q04JA",
+      "B": "How much time spent on homework in: Total time for all homework in all subjects, including subjects not listed above",
+      "C": "NUM",
+      "D": "2.0",
+      "E": "270",
+      "F": "1.0-6.0"
+    },
+    {
+      "A": "W_FSTUWT",
+      "B": "FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT WEIGHT",
+      "C": "NUM",
+      "D": "8.5",
+      "E": "1084",
+      "F": "1.0-2371.65"
+    },
+    {
+      "A": "PV1MATH",
+      "B": "Plausible Value 1 in Mathematics",
+      "C": "NUM",
+      "D": "8.3",
+      "E": "1167",
+      "F": "0.0-943.04"
+    }
+  ]
+}
